@@ -1181,8 +1181,8 @@ provides-extras = ["teds", "cli", "hf", "all", "dev"]
 
 [package.metadata.requires-dev]
 lint = [
-    { name = "ruff", specifier = "==0.17.4" },
-    { name = "ty", specifier = "==0.0.99" },
+    { name = "ruff", specifier = "==0.17.8" },
+    { name = "ty", specifier = "==1.5.0" },
 ]
 
 [[package]]
